@@ -1,0 +1,2 @@
+# Personal known English words (one word per line, # for comments)
+# Add words here or use: corpus-analyzer --mark-known word1,word2

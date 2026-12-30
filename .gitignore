@@ -1,0 +1,6 @@
+build/
+out/
+*.exe
+*.obj
+*.o
+.vscode/.browse.c_cpp.db*
