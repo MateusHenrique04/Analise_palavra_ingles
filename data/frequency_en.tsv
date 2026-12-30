@@ -1,0 +1,441 @@
+# word	rank	band	cefr	gloss_pt
+time	1	K1	A1	tempo / vez
+year	2	K1	A1	ano
+people	3	K1	A1	pessoas
+way	4	K1	A1	caminho / jeito
+day	5	K1	A1	dia
+man	6	K1	A1	homem
+thing	7	K1	A1	coisa
+woman	8	K1	A1	mulher
+life	9	K1	A1	vida
+child	10	K1	A1	crianca
+world	11	K1	A1	mundo
+school	12	K1	A1	escola
+state	13	K1	A2	estado / afirmar
+family	14	K1	A1	familia
+student	15	K1	A1	estudante
+group	16	K1	A1	grupo
+country	17	K1	A1	pais
+problem	18	K1	A1	problema
+hand	19	K1	A1	mao
+part	20	K1	A1	parte
+place	21	K1	A1	lugar
+case	22	K1	A2	caso
+week	23	K1	A1	semana
+company	24	K1	A2	empresa / companhia
+system	25	K1	A2	sistema
+program	26	K1	A2	programa
+question	27	K1	A1	pergunta / questao
+work	28	K1	A1	trabalho / trabalhar
+government	29	K1	A2	governo
+number	30	K1	A1	numero
+night	31	K1	A1	noite
+point	32	K1	A2	ponto / apontar
+home	33	K1	A1	casa / lar
+water	34	K1	A1	agua
+room	35	K1	A1	quarto / sala
+mother	36	K1	A1	mae
+area	37	K1	A2	area
+money	38	K1	A1	dinheiro
+story	39	K1	A1	historia
+fact	40	K1	A2	fato
+month	41	K1	A1	mes
+lot	42	K1	A1	muito / lote
+right	43	K1	A1	direito / certo
+study	44	K1	A1	estudo / estudar
+book	45	K1	A1	livro
+eye	46	K1	A1	olho
+job	47	K1	A1	emprego / tarefa
+word	48	K1	A1	palavra
+business	49	K1	A2	negocio
+issue	50	K1	B1	assunto / questao
+side	51	K1	A2	lado
+kind	52	K1	A1	tipo / gentil
+head	53	K1	A1	cabeca
+house	54	K1	A1	casa
+service	55	K1	A2	servico
+friend	56	K1	A1	amigo
+father	57	K1	A1	pai
+power	58	K1	A2	poder / energia
+hour	59	K1	A1	hora
+game	60	K1	A1	jogo
+line	61	K1	A2	linha
+end	62	K1	A1	fim / terminar
+member	63	K1	A2	membro
+law	64	K1	A2	lei
+car	65	K1	A1	carro
+city	66	K1	A1	cidade
+community	67	K1	B1	comunidade
+name	68	K1	A1	nome
+president	69	K1	A2	presidente
+team	70	K1	A1	equipe
+minute	71	K1	A1	minuto
+idea	72	K1	A1	ideia
+kid	73	K1	A1	crianca
+body	74	K1	A1	corpo
+information	75	K1	A1	informacao
+back	76	K1	A1	costas / voltar
+parent	77	K1	A1	pai ou mae
+face	78	K1	A1	rosto / enfrentar
+others	79	K1	A1	outros
+level	80	K1	A2	nivel
+office	81	K1	A1	escritorio
+door	82	K1	A1	porta
+health	83	K1	A2	saude
+person	84	K1	A1	pessoa
+art	85	K1	A1	arte
+war	86	K1	A2	guerra
+history	87	K1	A1	historia
+party	88	K1	A1	festa / partido
+result	89	K1	A2	resultado
+change	90	K1	A1	mudanca / mudar
+morning	91	K1	A1	manha
+reason	92	K1	A2	razao / motivo
+research	93	K1	B1	pesquisa
+girl	94	K1	A1	menina
+guy	95	K1	A2	cara / rapaz
+moment	96	K1	A2	momento
+air	97	K1	A1	ar
+teacher	98	K1	A1	professor
+force	99	K1	B1	forca / forcar
+education	100	K1	A2	educacao
+make	105	K1	A1	fazer / criar
+go	106	K1	A1	ir
+know	107	K1	A1	saber / conhecer
+take	108	K1	A1	pegar / levar
+see	109	K1	A1	ver
+come	110	K1	A1	vir
+think	111	K1	A1	pensar
+look	112	K1	A1	olhar
+want	113	K1	A1	querer
+give	114	K1	A1	dar
+use	115	K1	A1	usar
+find	116	K1	A1	encontrar
+tell	117	K1	A1	contar / dizer
+ask	118	K1	A1	perguntar / pedir
+seem	119	K1	A2	parecer
+feel	120	K1	A1	sentir
+try	121	K1	A1	tentar
+leave	122	K1	A1	deixar / sair
+call	123	K1	A1	chamar / ligar
+need	124	K1	A1	precisar
+become	125	K1	A2	tornar-se
+put	126	K1	A1	colocar
+mean	127	K1	A2	significar / querer dizer
+keep	128	K1	A2	manter / guardar
+let	129	K1	A2	deixar / permitir
+begin	130	K1	A2	comecar
+help	131	K1	A1	ajudar
+talk	132	K1	A1	conversar
+turn	133	K1	A2	virar / tornar
+start	134	K1	A1	comecar
+show	135	K1	A1	mostrar
+hear	136	K1	A1	ouvir
+play	137	K1	A1	jogar / tocar
+run	138	K1	A1	correr / executar
+move	139	K1	A1	mover / mudar
+like	140	K1	A1	gostar / como
+live	141	K1	A1	viver / morar
+believe	142	K1	A2	acreditar
+hold	143	K1	A2	segurar / realizar
+bring	144	K1	A1	trazer
+happen	145	K1	A2	acontecer
+write	146	K1	A1	escrever
+provide	147	K1	B1	fornecer
+sit	148	K1	A1	sentar
+stand	149	K1	A1	ficar de pe
+lose	150	K1	A2	perder
+pay	151	K1	A1	pagar
+meet	152	K1	A1	encontrar / conhecer
+include	153	K1	A2	incluir
+continue	154	K1	A2	continuar
+set	155	K1	A2	definir / colocar
+learn	156	K1	A1	aprender
+lead	157	K1	B1	liderar / levar
+understand	158	K1	A1	entender
+watch	159	K1	A1	assistir / observar
+follow	160	K1	A2	seguir
+stop	161	K1	A1	parar
+create	162	K1	A2	criar
+speak	163	K1	A1	falar
+read	164	K1	A1	ler
+allow	165	K1	B1	permitir
+add	166	K1	A1	adicionar
+spend	167	K1	A2	gastar / passar tempo
+grow	168	K1	A2	crescer
+open	169	K1	A1	abrir
+walk	170	K1	A1	caminhar
+win	171	K1	A1	vencer / ganhar
+offer	172	K1	A2	oferecer
+remember	173	K1	A1	lembrar
+love	174	K1	A1	amar
+consider	175	K1	B1	considerar
+appear	176	K1	B1	aparecer
+buy	177	K1	A1	comprar
+wait	178	K1	A1	esperar
+serve	179	K1	B1	servir
+die	180	K1	A2	morrer
+send	181	K1	A1	enviar
+expect	182	K1	B1	esperar (expectativa)
+build	183	K1	A2	construir
+stay	184	K1	A1	ficar / permanecer
+fall	185	K1	A2	cair
+cut	186	K1	A2	cortar
+reach	187	K1	B1	alcancar
+kill	188	K1	A2	matar
+remain	189	K1	B1	permanecer
+suggest	190	K1	B1	sugerir
+raise	191	K1	B1	levantar / criar
+pass	192	K1	A2	passar
+sell	193	K1	A2	vender
+require	194	K1	B1	exigir / requerer
+report	195	K1	B1	relatar / relatorio
+decide	196	K1	A2	decidir
+pull	197	K1	A2	puxar
+good	201	K1	A1	bom
+new	202	K1	A1	novo
+first	203	K1	A1	primeiro
+last	204	K1	A1	ultimo / durar
+long	205	K1	A1	longo
+great	206	K1	A1	otimo / grande
+little	207	K1	A1	pequeno / pouco
+own	208	K1	A2	proprio / possuir
+old	209	K1	A1	velho / antigo
+big	210	K1	A1	grande
+high	211	K1	A1	alto
+different	212	K1	A1	diferente
+small	213	K1	A1	pequeno
+large	214	K1	A2	grande / amplo
+next	215	K1	A1	proximo
+early	216	K1	A1	cedo
+young	217	K1	A1	jovem
+important	218	K1	A1	importante
+public	219	K1	A2	publico
+bad	220	K1	A1	ruim
+same	221	K1	A1	mesmo
+able	222	K1	A2	capaz
+real	223	K1	A2	real / verdadeiro
+best	224	K1	A1	melhor
+better	225	K1	A1	melhor
+sure	226	K1	A2	certo / seguro
+free	227	K1	A1	livre / gratis
+true	228	K1	A2	verdadeiro
+full	229	K1	A1	cheio / completo
+special	230	K1	A1	especial
+easy	231	K1	A1	facil
+clear	232	K1	A2	claro
+recent	233	K1	B1	recente
+certain	234	K1	B1	certo / determinado
+personal	235	K1	A2	pessoal
+hard	236	K1	A1	duro / dificil
+available	237	K2	B1	disponivel
+likely	238	K2	B1	provavel
+short	239	K1	A1	curto
+single	240	K1	A2	unico / solteiro
+simple	241	K1	A2	simples
+natural	242	K1	A2	natural
+english	300	K1	A1	ingles
+real-world	1800	K3	B2	do mundo real
+effective	950	K2	B1	eficaz / efetivo
+memorize	2400	K3	B2	memorizar
+isolate	2100	K3	B2	isolar
+isolated	2150	K3	B2	isolado
+well-known	1400	K2	B1	bem conhecido
+novel	1350	K2	B1	romance / novo
+engaging	2600	K3	B2	cativante / envolvente
+article	650	K1	A2	artigo
+encounter	1750	K2	B2	encontrar / deparar-se
+context	1100	K2	B1	contexto
+reluctant	2850	K3	B2	relutante / hesitante
+unfamiliar	2300	K3	B2	desconhecido / nao familiar
+familiar	1050	K2	B1	familiar / conhecido
+completely	700	K1	B1	completamente
+fine	450	K1	A1	bem / otimo / multa
+instead	550	K1	A2	em vez disso
+sentence	680	K1	A2	frase / sentenca
+brief	1550	K2	B1	breve / curto
+glimpse	3400	K4	C1	vislumbre / olhada rapida
+overall	1600	AWL	B2	geral / no todo
+meaning	720	K1	A2	significado
+repeat	880	K1	A2	repetir
+repeated	1250	K2	B1	repetido
+exposure	2250	AWL	B2	exposicao
+vocabulary	1300	K2	B1	vocabulario
+tool	750	K1	A2	ferramenta
+effortlessly	3800	K4	C1	sem esforco / facilmente
+effortless	3750	K4	C1	sem esforco
+consistency	2900	AWL	B2	consistencia
+consistent	2450	AWL	B2	consistente
+matter	480	K1	A2	importar / materia
+intensity	2700	AWL	B2	intensidade
+twenty	310	K1	A1	vinte
+daily	820	K1	A2	diario / diariamente
+reading	420	K1	A1	leitura
+remarkable	2200	K3	B2	notavel / extraordinario
+momentum	3600	K4	C1	impulso / embalo
+achieve	1150	AWL	B1	alcancar / conquistar
+acquire	1650	AWL	B2	adquirir
+adapt	1700	AWL	B2	adaptar
+adequate	2050	AWL	B2	adequado
+adjust	1850	AWL	B2	ajustar
+advantage	920	K1	B1	vantagem
+affect	1020	AWL	B1	afetar
+alternative	1450	AWL	B2	alternativa
+analyze	1500	AWL	B2	analisar
+approach	1080	AWL	B1	abordagem / aproximar
+appropriate	1420	AWL	B2	apropriado
+aspect	1380	AWL	B2	aspecto
+assess	1900	AWL	B2	avaliar
+assume	1220	AWL	B2	assumir / supor
+attitude	1260	AWL	B1	atitude
+aware	1280	AWL	B1	ciente / consciente
+benefit	980	AWL	B1	beneficio
+capable	1580	AWL	B2	capaz
+challenge	1040	AWL	B1	desafio / desafiar
+circumstance	1780	AWL	B2	circunstancia
+clarify	2350	AWL	B2	esclarecer
+coherent	3200	AWL	C1	coerente
+commit	1520	AWL	B2	comprometer-se
+communicate	1180	AWL	B1	comunicar
+complex	1240	AWL	B2	complexo
+concept	1320	AWL	B2	conceito
+conclude	1480	AWL	B2	concluir
+conduct	1540	AWL	B2	conduzir / conduta
+confident	1360	K2	B1	confiante
+confirm	1290	K2	B1	confirmar
+consequence	1620	AWL	B2	consequencia
+constitute	2500	AWL	C1	constituir
+consume	1820	AWL	B2	consumir
+contribute	1560	AWL	B2	contribuir
+convince	1460	K2	B1	convencer
+crucial	1950	AWL	B2	crucial
+curious	1640	K2	B1	curioso
+decade	1340	AWL	B2	decada
+decline	1680	AWL	B2	recusar / declinio
+define	1440	AWL	B1	definir
+demonstrate	1590	AWL	B2	demonstrar
+derive	2380	AWL	B2	derivar
+describe	780	K1	A2	descrever
+despite	1120	AWL	B1	apesar de
+determine	1210	AWL	B2	determinar
+develop	840	K1	A2	desenvolver
+device	1190	K2	B1	dispositivo
+distinguish	2180	AWL	B2	distinguir
+diverse	2120	AWL	B2	diverso
+dominant	2280	AWL	B2	dominante
+efficient	1740	AWL	B2	eficiente
+emerge	1920	AWL	B2	surgir / emergir
+emphasize	1880	AWL	B2	enfatizar
+enable	1510	AWL	B2	permitir / habilitar
+enhance	1980	AWL	B2	melhorar / aprimorar
+ensure	1410	AWL	B2	garantir
+environment	960	AWL	B1	ambiente / meio ambiente
+essential	1390	AWL	B1	essencial
+establish	1310	AWL	B2	estabelecer
+evaluate	1760	AWL	B2	avaliar
+evidence	1090	AWL	B1	evidencia / prova
+evolve	2020	AWL	B2	evoluir
+examine	1470	K2	B1	examinar
+expand	1670	AWL	B2	expandir
+experience	640	K1	A2	experiencia
+explain	690	K1	A2	explicar
+explicit	2750	AWL	C1	explicito
+explore	1270	K2	B1	explorar
+express	1010	K2	B1	expressar
+extend	1610	AWL	B2	estender
+factor	1230	AWL	B1	fator
+feature	1140	AWL	B1	recurso / caracteristica
+flexible	1940	AWL	B2	flexivel
+fluent	2650	K3	B2	fluente
+focus	940	AWL	B1	foco / focar
+framework	2080	AWL	C1	estrutura / arcabouco
+function	1200	AWL	B1	funcao / funcionar
+fundamental	1890	AWL	B2	fundamental
+generate	1630	AWL	B2	gerar
+goal	860	K1	A2	objetivo / meta
+gradual	2420	K3	B2	gradual
+habit	1430	K2	B1	habito
+highlight	1790	AWL	B2	destacar / destaque
+hypothesis	2800	AWL	C1	hipotese
+identify	1160	AWL	B1	identificar
+illustrate	1840	AWL	B2	ilustrar
+impact	1170	AWL	B1	impacto
+implement	1860	AWL	B2	implementar
+imply	1960	AWL	B2	implicar / sugerir
+improve	890	K1	A2	melhorar
+incentive	2550	AWL	C1	incentivo
+indicate	1285	AWL	B1	indicar
+individual	1030	AWL	B1	individual / individuo
+inevitable	2680	AWL	C1	inevitavel
+influence	1130	K2	B1	influencia / influenciar
+initial	1570	AWL	B2	inicial
+insight	2040	AWL	C1	percepcao / insight
+instance	1490	AWL	B2	exemplo / instancia
+integrate	2140	AWL	B2	integrar
+interpret	1870	AWL	B2	interpretar
+investigate	1690	AWL	B2	investigar
+involve	1060	AWL	B1	envolver
+justify	1970	AWL	B2	justificar
+maintain	1370	AWL	B2	manter
+major	910	AWL	B1	principal / maior
+method	1110	AWL	B1	metodo
+motivate	1930	AWL	B2	motivar
+notion	2480	AWL	C1	nocao / ideia
+objective	1720	AWL	B2	objetivo
+obtain	1660	AWL	B2	obter
+obvious	1330	AWL	B1	obvio
+occur	1295	AWL	B1	ocorrer
+outcome	1710	AWL	B2	desfecho / resultado
+pattern	1275	K2	B1	padrao
+perceive	2160	AWL	B2	perceber
+perspective	1810	AWL	B2	perspectiva
+phenomenon	2520	AWL	C1	fenomeno
+potential	1305	AWL	B2	potencial
+precise	2190	AWL	B2	preciso / exato
+predict	1605	AWL	B2	prever
+previous	1195	AWL	B1	anterior
+primary	1555	AWL	B2	primario / principal
+principle	1530	AWL	B2	principio
+process	790	AWL	A2	processo
+promote	1455	AWL	B2	promover
+proportion	2220	AWL	B2	proporcao
+pursue	2090	AWL	B2	perseguir / buscar
+range	1070	AWL	B1	faixa / alcance
+react	1505	AWL	B1	reagir
+recognize	1185	K2	B1	reconhecer
+reflect	1425	AWL	B2	refletir
+relevant	1515	AWL	B2	relevante
+rely	1625	AWL	B2	confiar / depender
+resolve	1910	AWL	B2	resolver
+resource	1155	AWL	B1	recurso
+respond	1235	AWL	B1	responder
+retain	2240	AWL	C1	reter / manter
+reveal	1405	AWL	B2	revelar
+role	990	AWL	B1	papel / funcao
+significant	1245	AWL	B2	significativo
+similar	870	AWL	A2	semelhante
+source	1005	AWL	B1	fonte
+specific	1105	AWL	B1	especifico
+strategy	1215	AWL	B1	estrategia
+structure	1165	AWL	B1	estrutura
+sufficient	1990	AWL	B2	suficiente
+summary	1830	AWL	B1	resumo
+support	770	K1	A2	apoiar / suporte
+sustain	2320	AWL	C1	sustentar
+target	1315	AWL	B1	alvo / meta
+technique	1415	AWL	B1	tecnica
+tendency	2260	AWL	B2	tendencia
+theory	1255	AWL	B1	teoria
+therefore	1265	K2	B1	portanto
+thorough	2620	K3	C1	minucioso / completo
+throughout	1325	K2	B1	ao longo de
+tradition	1375	AWL	B1	tradicao
+transform	1800	AWL	B2	transformar
+trend	1585	AWL	B2	tendencia
+ultimate	2110	AWL	B2	final / definitivo
+unique	1355	AWL	B1	unico
+valid	2060	AWL	B2	valido
+vary	1545	AWL	B2	variar
+version	1385	AWL	B1	versao
+whereas	2170	AWL	B2	enquanto que
+widespread	2290	AWL	B2	generalizado

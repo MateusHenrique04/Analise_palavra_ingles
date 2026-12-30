@@ -6,6 +6,10 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_CXX_EXTENSIONS OFF)
 set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 
+if (MSVC)
+    add_compile_options(/utf-8) # UI strings are UTF-8 (Portuguese accents)
+endif()
+
 include(FetchContent)
 set(CMAKE_POLICY_VERSION_MINIMUM 3.5)
 
@@ -43,18 +47,25 @@ FetchContent_Declare(
 FetchContent_MakeAvailable(imgui)
 
 add_library(corpus_core STATIC
+    src/app_paths.cpp
     src/cli.cpp
     src/txt_extractor.cpp
     src/epub_extractor.cpp
     src/pdf_extractor.cpp
     src/extractor.cpp
     src/word_list.cpp
+    src/linguistics.cpp
+    src/vocab_store.cpp
+    src/tts.cpp
     src/analyzer.cpp
     src/markdown_writer.cpp
 )
 
 target_include_directories(corpus_core PUBLIC include)
 target_link_libraries(corpus_core PUBLIC miniz)
+if (WIN32)
+    target_link_libraries(corpus_core PUBLIC shell32)
+endif()
 
 if (MSVC)
     target_compile_options(corpus_core PRIVATE /W4)
@@ -74,12 +85,14 @@ add_executable(corpus-analyzer-gui
     ${imgui_SOURCE_DIR}/imgui_draw.cpp
     ${imgui_SOURCE_DIR}/imgui_tables.cpp
     ${imgui_SOURCE_DIR}/imgui_widgets.cpp
+    ${imgui_SOURCE_DIR}/misc/cpp/imgui_stdlib.cpp
     ${imgui_SOURCE_DIR}/backends/imgui_impl_glfw.cpp
     ${imgui_SOURCE_DIR}/backends/imgui_impl_opengl3.cpp
 )
 target_include_directories(corpus-analyzer-gui PRIVATE
     ${imgui_SOURCE_DIR}
     ${imgui_SOURCE_DIR}/backends
+    ${imgui_SOURCE_DIR}/misc/cpp
 )
 target_link_libraries(corpus-analyzer-gui PRIVATE
     corpus_core

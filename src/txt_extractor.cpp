@@ -7,17 +7,17 @@ std::optional<std::string> extract_txt(const std::filesystem::path& path,
                                        std::string& error_message) {
     std::error_code ec;
     if (!std::filesystem::exists(path, ec)) {
-        error_message = "File not found: " + path.string();
+        error_message = "File not found.";
         return std::nullopt;
     }
     if (!std::filesystem::is_regular_file(path, ec)) {
-        error_message = "Path is not a regular file: " + path.string();
+        error_message = "Path is not a regular file.";
         return std::nullopt;
     }
 
     std::ifstream file(path, std::ios::binary);
     if (!file) {
-        error_message = "Failed to open file: " + path.string();
+        error_message = "Failed to open file.";
         return std::nullopt;
     }
 

@@ -42,21 +42,26 @@ std::optional<std::string> extract_pdf(const std::filesystem::path& path,
                                        std::string& error_message) {
     std::error_code ec;
     if (!std::filesystem::exists(path, ec) || !std::filesystem::is_regular_file(path, ec)) {
-        error_message = "PDF file not found: " + path.string();
+        error_message = "PDF file not found.";
         return std::nullopt;
     }
 
+#ifdef _WIN32
+    // Wide command line so paths with accents (e.g. "Área de Trabalho") work.
+    const std::wstring path_w = path.wstring();
+    if (path_w.find(L'"') != std::wstring::npos) {
+        error_message = "PDF path contains unsupported quote character.";
+        return std::nullopt;
+    }
+    const std::wstring cmd = L"pdftotext -enc UTF-8 \"" + path_w + L"\" - 2>nul";
+    FILE* pipe = _wpopen(cmd.c_str(), L"rb");
+#else
     const std::string path_str = path.string();
     if (path_str.find('"') != std::string::npos) {
         error_message = "PDF path contains unsupported quote character.";
         return std::nullopt;
     }
-
-    std::string cmd = "pdftotext -enc UTF-8 \"" + path_str + "\" - 2>nul";
-#ifdef _WIN32
-    FILE* pipe = _popen(cmd.c_str(), "rb");
-#else
-    cmd = "pdftotext -enc UTF-8 \"" + path_str + "\" - 2>/dev/null";
+    const std::string cmd = "pdftotext -enc UTF-8 \"" + path_str + "\" - 2>/dev/null";
     FILE* pipe = popen(cmd.c_str(), "r");
 #endif
     if (!pipe) {

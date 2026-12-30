@@ -1,6 +1,8 @@
 #include "analyzer.hpp"
+#include "app_paths.hpp"
 #include "cli.hpp"
 #include "extractor.hpp"
+#include "linguistics.hpp"
 #include "markdown_writer.hpp"
 #include "word_list.hpp"
 
@@ -22,6 +24,17 @@ int main(int argc, char* argv[]) {
         return 0;
     }
 
+    // Default list paths are relative to data/; resolve them next to the executable when needed.
+    const auto data_dir = find_data_dir();
+    auto resolve_default = [&](std::filesystem::path& p) {
+        std::error_code ec;
+        if (p.is_relative() && !std::filesystem::exists(p, ec) && p.parent_path() == "data") {
+            p = data_dir / p.filename();
+        }
+    };
+    resolve_default(opts->stopwords_path);
+    resolve_default(opts->known_words_path);
+
     if (!opts->mark_known_words.empty()) {
         int added = append_known_words(opts->known_words_path, opts->mark_known_words, error_message);
         if (added < 0) {
@@ -42,10 +55,13 @@ int main(int argc, char* argv[]) {
         return 1;
     }
 
+    const LinguisticResources resources = load_linguistic_resources(path_to_utf8(data_dir));
+
     AnalysisOptions analysis_opts;
     analysis_opts.stopwords = load_word_list(opts->stopwords_path);
     analysis_opts.known_words = load_word_list(opts->known_words_path);
     analysis_opts.lemmatize = opts->lemmatize;
+    analysis_opts.resources = &resources;
 
     const AnalysisResult result = analyze_text(*text, analysis_opts);
 
